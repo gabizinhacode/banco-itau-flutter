@@ -1,16 +1,45 @@
-# itau_1
+# 💰 Banco Itaú - Clone em Flutter
 
-A new Flutter project.
+Este projeto é um aplicativo mobile desenvolvido em Flutter com o objetivo de recriar algumas telas do aplicativo do banco Itaú.
 
-## Getting Started
+## 📱 Funcionalidades
 
-This project is a starting point for a Flutter application.
+* Tela de Login
+* Navegação entre telas
+* Tela inicial com opções bancárias
+* Tela de extrato com saldo e transações
+* Interface inspirada no app real
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Tecnologias utilizadas
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* Flutter
+* Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🎨 Design
+
+O design foi inspirado no aplicativo do banco Itaú, utilizando cores, layout e estrutura semelhantes para fins educacionais.
+
+## 📂 Estrutura do projeto
+
+```
+lib/
+ ├── pages/
+ │   ├── login_page.dart
+ │   ├── home_page.dart
+ │   ├── extrato_page.dart
+ ├── main.dart
+```
+
+## ▶️ Como executar
+
+```bash
+flutter pub get
+flutter run
+```
+
+## 👩‍💻 Desenvolvido por
+
+Gabriela Pereira dos Santos
+
+```
+```
